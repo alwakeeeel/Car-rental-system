@@ -1,4 +1,4 @@
-# Car Rental Management System — Programming 2 Project 2
+# Car Rental Management System
 
 A Java Swing desktop application developed using Java and Java Swing. It provides a graphical interface for managing users, vehicles, rentals, returns, and reports. The project integrates the team's six assigned work areas into one complete application.
 
